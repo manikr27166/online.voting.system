@@ -1,0 +1,116 @@
+body{
+    background-image: url(https://thumbs.dreamstime.com/z/online-voting-hand-hologram-ballot-box-internet-voting-mobile-phone-blue-background-mixed-environment-200776921.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.mainform{
+    width: 90%;
+    max-width: 420px;
+    height: 655px;
+    background: rgba(253, 235, 182, 0.95);
+    padding: 25px 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.myform{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.myform label{
+    text-align: left;
+    font-weight: bold;
+}
+
+.myform input{
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    outline: none;
+}
+
+.btn{
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(65, 125, 255);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover{
+    background-color: rgb(40, 100, 240);
+}
+
+.box{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.box input{
+    width: 20px;
+    height: 12px;
+    margin-right: 8px;
+}
+
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon a{
+    text-decoration: none;
+    color: black;
+}
+
+.icon a:hover{
+    color: rgb(26, 2, 246);
+}
+
+.mainform h2{
+    color: rgb(60, 120, 240);
+    margin-bottom: 15px;
+}
+
+@media (max-width: 480px){
+    .mainform{
+        padding: 0px;
+        width: 95%;
+    }
+
+    .myform input{
+        padding: 10px;
+    }
+
+    .btn{
+        padding: 10px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px){
+    .mainform{
+        width: 70%;
+    }
+}
+
+@media (min-width: 769px){
+    .mainform{
+        max-width: 450px;
+    }
+}

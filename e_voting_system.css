@@ -1,0 +1,152 @@
+.navbar{
+    background-color: rgb(246, 163, 220);
+}
+.navbar .nav-link {
+    font-weight: 700;
+    color: white;
+}
+.navbar .nav-link:hover{
+    color: rgb(31, 0, 232);
+}
+
+.yogi{
+    border-radius: 100%;
+    font-size: 20px;
+    font-weight: bold;
+}
+#intro{
+    background: linear-gradient(rgb(252, 242, 227),rgb(204, 204, 235));
+}
+#aboutOVS{
+    background: linear-gradient(rgb(251, 251, 242));
+}
+#features{
+    background-color: aliceblue;
+}
+#why{
+    background: linear-gradient(rgb(250, 242, 229));
+    padding-bottom: 50px;
+}
+#services{
+    background: linear-gradient(rgb(229, 244, 249));
+    padding-bottom: 50px;
+}
+#service{
+    background-color: aliceblue;
+    padding: 60px 0px;
+}
+.highlight {
+    color: #1bde0a;
+    font-weight: bold;
+}
+.about-text {
+    font-size: 20px;
+    line-height: 1.7;
+}
+.about-links {
+    list-style: none;
+    padding-left: 25px;
+}
+.about-links li {
+    margin-bottom: 10px;
+}
+.about-links a {
+    text-decoration: none;
+    color: #670ffe;
+    font-weight: 500;
+}
+
+.about-links a:hover {
+    color: #fc041d;
+    text-decoration: underline;
+}
+
+.detail{
+    padding: 50px;
+}
+
+.feature{
+    margin-bottom: 20px;
+    padding: 50px 20px;
+}
+
+.card{
+    background-color: #fef7fd;
+}
+.card h5{
+    color: #579ff8;
+}
+#about{
+    background-color: rgb(229, 251, 251);
+    padding: 50px 0px;
+}
+.aboutus h3{
+    color: #579ff8;
+}
+
+.text{
+    color: #ef08cc;
+    font-weight: bold;
+}
+.stat-card {
+    border-radius: 12px;
+}
+.stat-card h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(255, 36, 36);
+}
+
+.stat-card p {
+    color: rgb(101, 85, 241);
+    font-weight: bold;
+}
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.feature-card {
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+#contact{
+    background-color: #e9f7e8;
+}
+.contdata h3{
+    color: #579ff8;
+}
+.contact-card{
+    background-color: #f7fbf2;
+}
+#footer{
+    background-color: black;
+    color: white;
+    padding: 50px 0px;
+}
+.foot h3{
+    color: yellow;
+}
+.list a{
+    text-decoration: none;
+    line-height: 1.7;
+}
+.list a:hover{
+    color: rgb(254, 220, 174);
+}
+.copyright{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+.follow{
+    display: flex;
+    flex-direction: none;
+    align-items: center;
+}

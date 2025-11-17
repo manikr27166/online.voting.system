@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting Results</title>
+    <script src="https://kit.fontawesome.com/c29b4554fa.js" crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            background-color: rgb(209, 222, 240);
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+        center h1 {
+            color: red;
+        }
+        table {
+            width: 60%;
+            background: white;
+        }
+        th, td {
+            text-align: center;
+            font-size: 18px;
+        }
+        .stats {
+            color: rgb(81, 0, 255);
+            font-size: 18px;
+        }
+        @media (max-width: 600px) {
+            table {
+                width: 95%;
+            }
+            th, td {
+                font-size: 14px;
+                padding: 8px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            .stats {
+                margin-left: 10px;
+                font-size: 16px;
+            }
+        }
+        @media (min-width: 601px) and (max-width: 992px) {
+            table {
+                width: 80%;
+            }
+            th, td {
+                font-size: 16px;
+                padding: 10px;
+            }
+            .stats {
+                margin-left: 75px;
+                font-size: 17px;
+            }
+        }
+        @media (min-width: 993px) {
+            table {
+                width: 60%;
+            }
+            .stats {
+                margin-left: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <center>
+        <h1>Voting Results</h1>
+
+        <table border="2" cellspacing="0" cellpadding="10" style="color: rgb(126, 2, 115);">
+            <tr>
+                <th>Member</th>
+                <th>Symbol</th>
+                <th>Votes</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td><i class="fa-solid fa-building-columns"></i></td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td><i class="fa-solid fa-graduation-cap"></i></td>
+                <td>52</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td><i class="fa-solid fa-bell"></i></td>
+                <td>40</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td><i class="fa-brands fa-slack"></i></td>
+                <td>60</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td><i class="fa-solid fa-hand"></i></td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td><i class="fa-brands fa-dropbox"></i></td>
+                <td>55</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>NOTA</td>
+                <td>12</td>
+            </tr>
+        </table>
+        <br>
+    </center>
+
+    <div class="stats">
+        <h4>Total No. of Persons : 500</h4>
+        <h4>No. of persons voted : 350</h4>
+        <h4>No. of persons left : 150</h4>
+    </div>
+
+</body>
+</html>

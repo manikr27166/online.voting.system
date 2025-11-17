@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(218, 238, 248);
+}
+.text{
+    color: orange;
+}
+.form-card {
+    background-color: rgb(254, 248, 254); 
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.form-control {
+    height: 35px;
+    border-radius: 8px;
+}
+textarea.form-control {
+    height: 10px;
+}
+.btn-primary {
+    background: #0d6efd;
+    border: none;
+    height: 45px;
+    font-size: 17px;
+    border-radius: 8px;
+}
+.btn-primary:hover {
+    background: rgb(2, 173, 246);
+}
